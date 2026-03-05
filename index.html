@@ -120,26 +120,26 @@
 
         }
 
-        // function flower() {
-        //     const f = document.createElement("div")
-        //     f.className = "flower"
-        //     f.innerHTML = "🌸"
-        //     f.style.left = Math.random() * window.innerWidth + "px"
+        function flower() {
+            const f = document.createElement("div")
+            f.className = "flower"
+            f.innerHTML = "🌸"
+            f.style.left = Math.random() * window.innerWidth + "px"
 
-        //     document.body.appendChild(f)
+            document.body.appendChild(f)
 
-        //     anime({
-        //         targets: f,
-        //         translateY: window.innerHeight + 50,
-        //         rotate: 360,
-        //         duration: 5000,
-        //         easing: "linear",
-        //         complete: () => f.remove()
-        //     })
+            anime({
+                targets: f,
+                translateY: window.innerHeight + 50,
+                rotate: 360,
+                duration: 5000,
+                easing: "linear",
+                complete: () => f.remove()
+            })
 
-        // }
+        }
 
-        // setInterval(flower, 400)
+        setInterval(flower, 400)
 
 
         btn.onclick = () => {
