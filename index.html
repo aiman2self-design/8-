@@ -81,10 +81,18 @@
             color: #ff4d88;
             margin-bottom: 10px;
         }
+        
+        span {
+            color: gray;
+            opacity: 0.5;
+            position: absolute;
+            top: 20px;
+        }
     </style>
 </head>
 
 <body>
+    <span>made by Aiman</span>
 
     <h1 id="title">Нажми на кнопку 💐</h1>
 
@@ -98,6 +106,8 @@
             </p>
         </div>
     </div>
+
+
 
     <script>
         let clicks = 0
@@ -121,7 +131,7 @@
         }
 
         function flower() {
-            const f = document.createElement("div")
+            const f = documдent.createElement("div")
             f.className = "flower"
             f.innerHTML = "🌸"
             f.style.left = Math.random() * window.innerWidth + "px"
